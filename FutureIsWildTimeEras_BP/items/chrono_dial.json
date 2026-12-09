@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "fiw:chrono_dial",
+      "menu_category": { "category": "items" }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:damage": 1,
+      "minecraft:durability": { "max_durability": 1 },
+      "minecraft:hand_equipped": false,
+      "minecraft:icon": { "textures": { "default": "fiw_chrono_dial" } },
+      "minecraft:display_name": { "value": "item.fiw:chrono_dial" },
+      "minecraft:use_modifiers": {
+        "use_duration": 1.0,
+        "movement_modifier": 1.0
+      },
+      "minecraft:use_animation": "bow"
+    }
+  }
+}

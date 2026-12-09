@@ -1,0 +1,27 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "fiw:chrono_dial_recipe"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "GAG",
+      "ACA",
+      "GAG"
+    ],
+    "key": {
+      "G": { "item": "minecraft:gold_ingot" },
+      "A": { "item": "minecraft:amethyst_shard" },
+      "C": { "item": "minecraft:clock" }
+    },
+    "unlock": [
+      { "item": "minecraft:clock" },
+      { "item": "minecraft:amethyst_shard" }
+    ],
+    "result": {
+      "item": "fiw:chrono_dial",
+      "count": 1
+    }
+  }
+}

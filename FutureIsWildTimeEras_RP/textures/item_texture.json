@@ -1,0 +1,8 @@
+{
+  "resource_pack_name": "fiw_time_eras",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "fiw_chrono_dial": { "textures": "textures/items/chrono_dial" },
+    "fiw_temporal_shard": { "textures": "textures/items/temporal_shard" }
+  }
+}
